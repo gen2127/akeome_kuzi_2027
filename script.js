@@ -7,6 +7,8 @@ const fortunes = [
   "凶",
 ];
 
+const appUrl = "https://gen2127.github.io/akeome_kuzi_2027/";
+
 const shrines = [
   { name: "明治神宮", query: "明治神宮" },
   { name: "伏見稲荷大社", query: "伏見稲荷大社" },
@@ -62,7 +64,8 @@ function drawOmikuji() {
 
   const shareText =
     `2027年のおみくじは「${currentFortune}」！\n` +
-    `おすすめの初詣先は「${currentShrine}」です。`;
+    `おすすめの初詣先は「${currentShrine}」です。\n` +
+    appUrl;
   shareButton.href =
     "https://twitter.com/intent/tweet?text=" +
     encodeURIComponent(shareText);
