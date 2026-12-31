@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#c83c32" />
+    <title>2027年 おみくじ</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><text y=%2252%22 font-size=%2252%22>⛩️</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="brand">
+        <p class="brand__year">2027</p>
+        <h1>おみくじ</h1>
+      </header>
+
+      <section class="omikuji" aria-live="polite">
+        <div id="initial-view" class="initial-view">
+          <div class="shrine-mark" aria-hidden="true">
+            <span class="shrine-mark__roof"></span>
+            <span class="shrine-mark__beam"></span>
+            <span class="shrine-mark__door"></span>
+          </div>
+          <button id="draw-button" class="draw-button" type="button">
+            おみくじを引く
+          </button>
+        </div>
+
+        <div id="result-view" class="result-view" hidden>
+          <div class="result-card">
+            <p class="result-card__label">運勢</p>
+            <p id="fortune" class="fortune"></p>
+          </div>
+
+          <section class="recommendation" aria-labelledby="recommendation-title">
+            <p id="recommendation-title" class="recommendation__label">
+              おすすめの初詣先
+            </p>
+            <a
+              id="shrine-link"
+              class="shrine-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span id="shrine-name"></span>
+              <span class="shrine-link__arrow" aria-hidden="true">↗</span>
+            </a>
+          </section>
+
+          <button id="redraw-button" class="redraw-button" type="button">
+            もう一度引く
+          </button>
+        </div>
+      </section>
+
+      <a id="share-button" class="share-button" href="#" role="button" hidden>
+        <span aria-hidden="true">𝕏</span>
+        <span>に投稿</span>
+      </a>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
